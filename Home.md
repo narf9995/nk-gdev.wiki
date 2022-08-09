@@ -7,7 +7,7 @@ Development:
 
 - [Version Schema](https://github.com/narf9995/nk-gdev/wiki/Versioning-Schema)
 
-- [Accessibility](https://github.com/narf9995/CARPS/wiki/Accessibility)
+- [Accessibility](https://github.com/narf9995/nk-gdev/wiki/Accessibility)
 
 - [Citations & Links](https://github.com/narf9995/nk-gdev/wiki/Citations-&-Links)
 
