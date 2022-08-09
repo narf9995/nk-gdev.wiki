@@ -11,6 +11,8 @@ Development:
 
 - [Citations & Links](https://github.com/narf9995/nk-gdev/wiki/Citations-&-Links)
 
+- [Designing a Core Concept](https://github.com/narf9995/nk-gdev/wiki/Designing-a-Core-Concept)
+
 Project Info:
 
 
